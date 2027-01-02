@@ -1,7 +1,7 @@
 Hui Download Manager 最终用户许可协议
 Hui Download Manager End User License Agreement
 
-版本 1.0.0 ｜ 2027-01-01 生效
+版本 1.0.1 ｜ 2027-01-02 生效
 著作权人：EDIY工作室（以下称“许可方”）
 产品：Hui Download Manager（含 HDM.exe、浏览器扩展、随附文档与素材，以下统称“本软件”）
 
