@@ -2,13 +2,13 @@
 
 Hui Download Manager（简称 HDM，中文名称：慧下载管理器）是 EDIY工作室开发的下载管理器，支持 Windows 桌面端、Android 客户端、浏览器扩展，以及 fnOS 与 Docker 分发形态。
 
-当前公开版本为 **1.0.0 正式版**。Windows 安装包与程序本体已做受信代码签名，发布者为「南京慧呗智能科技有限公司」；fnOS 的 x86 与 ARM 安装包均已完成开发者签名，可在飞牛应用中心校验来源。SmartScreen 或浏览器仍可能因下载量少弹出信誉提示，请在官网核对 SHA-256 后放行。
+当前公开版本为 **1.0.1 正式版**。Windows 安装包与程序本体已做受信代码签名，发布者为「南京慧呗智能科技有限公司」；fnOS 的 x86 与 ARM 安装包均已完成开发者签名，可在飞牛应用中心校验来源。SmartScreen 或浏览器仍可能因下载量少弹出信誉提示，请在官网核对 SHA-256 后放行。
 
 ## 下载
 
 - 产品主页：<https://hdm.ediy.net/>
 - 下载与校验：<https://hdm.ediy.net/download.html>
-- 1.0.0 校验清单：<https://hdm.ediy.net/updates/SHA256SUMS-1.0.0.txt>
+- 1.0.1 校验清单：<https://hdm.ediy.net/updates/SHA256SUMS-1.0.1.txt>
 
 Android 客户端、Windows 安装包/绿色版、浏览器扩展和 fnOS / Docker 包的版本与下载入口以官网下载页为准。
 
@@ -16,11 +16,11 @@ Android 客户端、Windows 安装包/绿色版、浏览器扩展和 fnOS / Dock
 
 | 平台 | 状态 |
 |---|---|
-| Windows 桌面端 | 1.0.0 正式版，已签名 |
-| Android 客户端 | 1.0.0 正式版（versionCode 16），支持 Android 9 及以上 |
-| 浏览器扩展 | 1.0.0，支持 Chromium / Edge / Firefox |
-| fnOS | 1.0.0，提供 x86 与 ARM 签名包 |
-| Docker | 1.0.0 镜像包 |
+| Windows 桌面端 | 1.0.1 正式版，已签名 |
+| Android 客户端 | 1.0.1 正式版（versionCode 17），支持 Android 9 及以上 |
+| 浏览器扩展 | 1.0.1，支持 Chromium / Edge / Firefox |
+| fnOS | 1.0.1，提供 x86 与 ARM 签名包 |
+| Docker | 1.0.1 镜像包 |
 | macOS / Linux 桌面端 | 暂未发布正式分发包 |
 | iOS | 暂无独立客户端 |
 
